@@ -26,7 +26,7 @@ class StudentManager:
         self.students = []
 
     def display_students(self):
-       
+       pass
 
     def add_student(self):
         student_id = input("Nhập mã sinh viên: ")
